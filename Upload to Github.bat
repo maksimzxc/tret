@@ -1,7 +1,7 @@
 @echo off
 
 REM Ссылка на GitHub репозиторий
-set REPO_URL=https://github.com/maksimzxc/try3.git
+set REPO_URL=https://github.com/maksimzxc/try4.git
 
 git remote remove origin
 git init
